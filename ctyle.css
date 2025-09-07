@@ -1,0 +1,96 @@
+body {
+    background-color: bisque;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: brown;
+    text-align: center;
+}
+
+form {
+    background-color: whitesmoke;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input[type="submit"] {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: burlywood;
+}
+
+
+a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.object{
+    text-align: center;
+}
+
+nav{
+    background-color: aqua;
+    padding: 20px;
+    
+}
+nav ul{
+    list-style:none;
+    display: flex;
+    
+}
+nav ul li {
+      margin-right: 20px;
+    }
+
+nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+}
+
+ nav ul li a:hover {
+      text-decoration: none;
+      color: brown;
+ }
